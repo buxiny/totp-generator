@@ -1,0 +1,240 @@
+/* 提取的必要 Bulma 核心样式与项目自定义样式精简整合版 */
+:root {
+  --primary: #00d1b2;
+  --info: #3e8ed0;
+  --text-grey: #7a7a7a;
+  --bg-light: #f5f5f5;
+  --border-color: #dbdbdb;
+  --text-strong: #363636;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  color: #4a4a4a;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.5;
+  background-color: #fff;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+h1.title, p.title {
+  color: var(--text-strong);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.125;
+  word-break: break-word;
+  margin-bottom: 1.5rem;
+}
+
+p.title.is-size-1 {
+  font-size: 3rem;
+  margin-bottom: 0;
+}
+
+.has-text-centered {
+  text-align: center !important;
+}
+
+.has-text-grey {
+  color: var(--text-grey) !important;
+}
+
+.is-size-7 {
+  font-size: 0.75rem !important;
+}
+
+.is-uppercase {
+  text-transform: uppercase !important;
+}
+
+.section {
+  padding: 3rem 1.5rem;
+  flex: 1;
+}
+
+.container {
+  flex-grow: 1;
+  margin: 0 auto;
+  position: relative;
+  width: auto;
+}
+
+@media screen and (min-width: 1068px) {
+  .container {
+    max-width: 600px;
+    width: 600px;
+  }
+}
+
+.field {
+  margin-bottom: 0.75rem;
+}
+
+.label {
+  color: var(--text-strong);
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+
+.control {
+  box-sizing: border-box;
+  clear: both;
+  font-size: 1rem;
+  position: relative;
+  text-align: inherit;
+}
+
+.control.is-clearfix::after {
+  clear: both;
+  content: " ";
+  display: table;
+}
+
+.input {
+  appearance: none;
+  background-color: #fff;
+  border-color: var(--border-color);
+  border-radius: 4px;
+  color: #363636;
+  box-shadow: inset 0 0.0625em 0.125em rgba(10, 10, 10, 0.05);
+  max-width: 100%;
+  width: 100%;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  display: inline-flex;
+  font-size: 1rem;
+  height: 2.5em;
+  justify-content: flex-start;
+  line-height: 1.5;
+  padding-bottom: calc(0.5em - 1px);
+  padding-left: calc(0.75em - 1px);
+  padding-right: calc(0.75em - 1px);
+  padding-top: calc(0.5em - 1px);
+  position: relative;
+  vertical-align: top;
+}
+
+.input:focus {
+  border-color: var(--info);
+  box-shadow: 0 0 0 0.125em rgba(62, 142, 208, 0.25);
+  outline: none;
+}
+
+.content {
+  margin-bottom: 1.5rem;
+}
+
+.progress {
+  appearance: none;
+  border: none;
+  border-radius: 9999px;
+  display: block;
+  height: 0.75rem;
+  overflow: hidden;
+  padding: 0;
+  width: 100%;
+  background-color: #ededed;
+}
+
+.progress::-webkit-progress-bar {
+  background-color: #ededed;
+}
+
+.progress::-webkit-progress-value {
+  background-color: var(--info);
+}
+
+.progress::-moz-progress-bar {
+  background-color: var(--info);
+}
+
+.progress.is-small {
+  height: 0.75rem;
+}
+
+.box {
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 0.5em 1em -0.125em rgba(10, 10, 10, 0.1), 0 0px 0 1px rgba(10, 10, 10, 0.02);
+  color: #4a4a4a;
+  display: block;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.button {
+  background-color: #fff;
+  border-color: var(--border-color);
+  border-width: 1px;
+  color: #363636;
+  cursor: pointer;
+  justify-content: center;
+  padding-bottom: calc(0.5em - 1px);
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-top: calc(0.5em - 1px);
+  text-align: center;
+  white-space: nowrap;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  box-shadow: none;
+  display: inline-flex;
+  font-size: 1rem;
+  height: 2.5em;
+  position: relative;
+  vertical-align: top;
+  margin: 0;
+}
+
+.button:hover {
+  border-color: #b5b5b5;
+  color: #363636;
+}
+
+.button.is-light {
+  background-color: var(--bg-light);
+  border-color: transparent;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.button.is-light:hover {
+  background-color: #eeeeee;
+  border-color: transparent;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.button.is-large {
+  font-size: 1.5rem;
+}
+.button.is-pulled-right {
+    float: right;
+}
+
+[v-cloak] { display: none; }
+
+.footer {
+  background-color: var(--bg-light);
+  padding: 2rem;
+  margin-top: auto;
+}
+
+.footer a {
+  color: var(--info);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #363636;
+}
